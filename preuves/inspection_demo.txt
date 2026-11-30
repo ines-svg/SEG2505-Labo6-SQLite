@@ -1,0 +1,9 @@
+inspection_demo
+Extraction ADB run-as, application arrêtée
+CREATE TABLE products (_id INTEGER PRIMARY KEY, productname TEXT NOT NULL UNIQUE, SKU INTEGER NOT NULL CHECK (SKU >= 0));
+SELECT _id, productname, SKU FROM products ORDER BY _id;
+_id | productname | SKU
+1 | Clavier | 1001
+1 ligne(s)
+PRAGMA integrity_check;
+ok

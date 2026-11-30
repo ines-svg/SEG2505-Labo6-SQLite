@@ -1,0 +1,48 @@
+01_application 'Saisissez un nom pour rechercher ou supprimer. Pour ajouter, renseignez aussi le SKU.'
+02_nom_vide 'Saisissez le nom du produit.'
+03_sku_invalide 'Le SKU doit être un entier entre 0 et 2147483647.'
+04_ajout 'Produit ajouté\nID : 1\nNom : Clavier\nSKU : 1001'
+05_doublon 'Ce nom existe déjà. Utilisez un autre nom.'
+06_recherche 'Produit trouvé\nID : 1\nNom : Clavier\nSKU : 1001'
+inspection_apres_ajout
+Extraction ADB run-as, application arrêtée
+CREATE TABLE products (_id INTEGER PRIMARY KEY, productname TEXT NOT NULL UNIQUE, SKU INTEGER NOT NULL CHECK (SKU >= 0));
+SELECT _id, productname, SKU FROM products ORDER BY _id;
+_id | productname | SKU
+1 | Clavier | 1001
+1 ligne(s)
+PRAGMA integrity_check;
+ok
+
+Traceback (most recent call last):
+  File "/tmp/lab6-tools/verify.py", line 40, in <module>
+    launch();fill(540,445,'Clavier');tap(540,948);capture('07_persistance','SKU : 1001')
+  File "/tmp/lab6-tools/verify.py", line 18, in capture
+    root=E.fromstring(xml);text=next(n.get('text') for n in root.iter('node') if n.get('resource-id')==PKG+':id/result')
+StopIteration
+07_persistance 'Produit trouvé\nID : 1\nNom : Clavier\nSKU : 1001'
+08_suppression 'Produit supprimé : Clavier'
+09_absent 'Aucun produit trouvé : Clavier'
+inspection_apres_suppression
+Extraction ADB run-as, application arrêtée
+CREATE TABLE products (_id INTEGER PRIMARY KEY, productname TEXT NOT NULL UNIQUE, SKU INTEGER NOT NULL CHECK (SKU >= 0));
+SELECT _id, productname, SKU FROM products ORDER BY _id;
+_id | productname | SKU
+0 ligne(s)
+PRAGMA integrity_check;
+ok
+
+10_suppression_persistante 'Aucun produit trouvé : Clavier'
+11_requete_parametree "Aucun produit trouvé : Clavier' OR 1=1--"
+12_demonstration 'Produit ajouté\nID : 1\nNom : Clavier\nSKU : 1001'
+inspection_demo
+Extraction ADB run-as, application arrêtée
+CREATE TABLE products (_id INTEGER PRIMARY KEY, productname TEXT NOT NULL UNIQUE, SKU INTEGER NOT NULL CHECK (SKU >= 0));
+SELECT _id, productname, SKU FROM products ORDER BY _id;
+_id | productname | SKU
+1 | Clavier | 1001
+1 ligne(s)
+PRAGMA integrity_check;
+ok
+
+TOUS LES TESTS SONT VALIDÉS

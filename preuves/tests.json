@@ -1,0 +1,32 @@
+[
+  {
+    "test": "07_persistance",
+    "affichage": "Produit trouvé\nID : 1\nNom : Clavier\nSKU : 1001",
+    "réussi": true
+  },
+  {
+    "test": "08_suppression",
+    "affichage": "Produit supprimé : Clavier",
+    "réussi": true
+  },
+  {
+    "test": "09_absent",
+    "affichage": "Aucun produit trouvé : Clavier",
+    "réussi": true
+  },
+  {
+    "test": "10_suppression_persistante",
+    "affichage": "Aucun produit trouvé : Clavier",
+    "réussi": true
+  },
+  {
+    "test": "11_requete_parametree",
+    "affichage": "Aucun produit trouvé : Clavier' OR 1=1--",
+    "réussi": true
+  },
+  {
+    "test": "12_demonstration",
+    "affichage": "Produit ajouté\nID : 1\nNom : Clavier\nSKU : 1001",
+    "réussi": true
+  }
+]

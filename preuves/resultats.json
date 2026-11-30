@@ -1,0 +1,62 @@
+[
+  {
+    "test": "01_application",
+    "resultat": "Saisissez un nom pour rechercher ou supprimer. Pour ajouter, renseignez aussi le SKU.",
+    "valide": true
+  },
+  {
+    "test": "02_nom_vide",
+    "resultat": "Saisissez le nom du produit.",
+    "valide": true
+  },
+  {
+    "test": "03_sku_invalide",
+    "resultat": "Le SKU doit être un entier entre 0 et 2147483647.",
+    "valide": true
+  },
+  {
+    "test": "04_ajout",
+    "resultat": "Produit ajouté\nID : 1\nNom : Clavier\nSKU : 1001",
+    "valide": true
+  },
+  {
+    "test": "05_doublon",
+    "resultat": "Ce nom existe déjà. Utilisez un autre nom.",
+    "valide": true
+  },
+  {
+    "test": "06_recherche",
+    "resultat": "Produit trouvé\nID : 1\nNom : Clavier\nSKU : 1001",
+    "valide": true
+  },
+  {
+    "test": "07_persistance",
+    "resultat": "Produit trouvé\nID : 1\nNom : Clavier\nSKU : 1001",
+    "valide": true
+  },
+  {
+    "test": "08_suppression",
+    "resultat": "Produit supprimé : Clavier",
+    "valide": true
+  },
+  {
+    "test": "09_absent",
+    "resultat": "Aucun produit trouvé : Clavier",
+    "valide": true
+  },
+  {
+    "test": "10_suppression_persistante",
+    "resultat": "Aucun produit trouvé : Clavier",
+    "valide": true
+  },
+  {
+    "test": "11_requete_parametree",
+    "resultat": "Aucun produit trouvé : Clavier' OR 1=1--",
+    "valide": true
+  },
+  {
+    "test": "12_demonstration",
+    "resultat": "Produit ajouté\nID : 1\nNom : Clavier\nSKU : 1001",
+    "valide": true
+  }
+]
