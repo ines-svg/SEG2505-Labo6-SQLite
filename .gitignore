@@ -1,0 +1,8 @@
+**/.gradle/
+**/build/
+**/local.properties
+*.iml
+.idea/
+.DS_Store
+preuves/emulateur.log
+SEG2505_Laboratoire6.docx
