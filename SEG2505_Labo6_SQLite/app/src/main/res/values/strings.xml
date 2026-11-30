@@ -1,1 +1,19 @@
-<resources><string name="app_name">Labo 6 SQLite</string></resources>
+<resources>
+    <string name="app_name">Labo 6 SQLite</string>
+    <string name="title">Gestion des produits</string>
+    <string name="intro">SQLite • SEG 2505 • Laboratoire 6</string>
+    <string name="name">Nom du produit</string>
+    <string name="sku">SKU numérique</string>
+    <string name="add">Ajouter</string>
+    <string name="find">Rechercher</string>
+    <string name="delete">Supprimer</string>
+    <string name="ready">Saisissez un nom pour rechercher ou supprimer. Pour ajouter, renseignez aussi le SKU.</string>
+    <string name="required_name">Saisissez le nom du produit.</string>
+    <string name="invalid_sku">Le SKU doit être un entier entre 0 et 2147483647.</string>
+    <string name="added">Produit ajouté\nID : %1$d\nNom : %2$s\nSKU : %3$d</string>
+    <string name="found">Produit trouvé\nID : %1$d\nNom : %2$s\nSKU : %3$d</string>
+    <string name="deleted">Produit supprimé : %1$s</string>
+    <string name="missing">Aucun produit trouvé : %1$s</string>
+    <string name="duplicate">Ce nom existe déjà. Utilisez un autre nom.</string>
+    <string name="db_error">L’opération SQLite a échoué.</string>
+</resources>
